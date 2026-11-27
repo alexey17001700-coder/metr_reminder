@@ -71,7 +71,7 @@ function notify(title, body) {
   if (!('Notification' in window)) return;
   if (Notification.permission !== 'granted') return;
   try {
-    const n = new Notification(title, { body, icon: 'icon-192.png', badge: 'icon-192.png', tag: 'metr' });
+    const n = new Notification(title, { body, icon: 'icon.svg', badge: 'icon.svg', tag: 'metr' });
     setTimeout(() => n.close(), 20000);
   } catch (e) {}
   if (navigator.vibrate) navigator.vibrate([200, 100, 200]);
